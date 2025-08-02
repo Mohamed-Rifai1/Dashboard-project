@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="en">
+
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin Dashboard</title>
+  <link rel="icon" href="logo.png.png">
+
+
+  <!--Google fonts-->
+
+  
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins&display=swap"
+      rel="stylesheet"/>
+
+
+  <!--My  css-->
+   <link rel="stylesheet" href="dashboard.css">
+
+
+
+
+  <!--icons-->
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" 
+  integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" 
+  crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+
+<body>
+  <!--Navigation coloumn-->
+
+  <div class="container">
+
+<div class="navigation">
+  
+ <ul>
+  <li>
+    <a href="">
+      
+      <span class="icon"><i class="fa-solid fa-earth-americas"></i></span>
+      <span class="title">Admin Dashboard</span>
+      
+    </a>
+  </li>
+
+    <li>
+    <a href="">
+      <span class="icon">
+        <i class="fa-solid fa-house"></i>
+      </span>
+      <span class="title">Home</span>
+    </a>
+  </li>
+
+
+    <li>
+    <a href="">
+      <span class="icon"><i class="fa-solid fa-users"></i></span>
+      <span  class="title">Customers</span>
+    </a>
+  </li>
+
+
+    <li>
+    <a href="">
+      <span class="icon"><i class="fa-solid fa-envelope"></i></span>
+      <span class="title">Messages</span>
+    </a>
+  </li>
+
+      <li>
+    <a href="">
+      <span class="icon"><i class="fa-solid fa-circle-question"></i></span>
+      <span class="title">Help</span>
+    </a>
+  </li>
+
+      <li>
+    <a href="">
+      <span class="icon"><i class="fa-solid fa-gear"></i></span>
+      <span class="title">Settings</span>
+    </a>
+  </li>
+
+      <li>
+    <a href="">
+      <span class="icon"><i class="fa-solid fa-lock"></i></span>
+      <span class="title">Password</span>
+    </a>
+  </li>
+
+
+      <li>
+    <a href="">
+      <span class="icon"><i class="fa-solid fa-arrow-right-from-bracket"></i></span>
+      <span class="title">Sign Out</span>
+    </a>
+  </li>
+
+
+
+
+ </ul> 
+
+</div>
+
+<!-------Main-------->
+
+<div class="main">
+
+  <div class="topbar">
+    <div class="toggle">
+      <i class="fa-solid fa-bars"></i>
+    </div>
+
+    <div class="search">
+       <label>
+        <input type="text" placeholder="Search Here"> 
+        <i class="fa-solid fa-magnifying-glass"></i>
+        </label>
+    </div>
+
+    <div class="user">
+      
+      <img src="user3.jpeg" alt="">
+
+    </div>
+
+
+  </div>
+    <!------Cards------->
+   <div class="cardbox">
+    
+    <div class="card">
+
+      <div>
+
+   <div class="numbers">1,783</div>
+   <div class="cardname">Daily Views</div>
+
+    </div>
+   
+    <div class="iconbox">
+      <i class="fa-solid fa-eye"></i>
+    </div> 
+
+   </div>
+
+       <div class="card">
+
+      <div>
+
+   <div class="numbers">87</div>
+   <div class="cardname">Sales</div>
+
+    </div>
+   
+    <div class="iconbox">
+      <i class="fa-solid fa-cart-shopping"></i>
+    </div> 
+
+   </div>
+
+       <div class="card">
+
+      <div>
+
+   <div class="numbers">231</div>
+   <div class="cardname">Comments</div>
+
+    </div>
+   
+    <div class="iconbox">
+      <i class="fa-solid fa-comment"></i>
+    </div> 
+
+   </div>
+
+       <div class="card">
+
+      <div>
+
+   <div class="numbers">$7,329</div>
+   <div class="cardname">Earnings</div>
+
+    </div>
+   
+    <div class="iconbox">
+      <i class="fa-solid fa-money-bill-1-wave"></i>
+    </div> 
+
+   </div>
+</div>
+
+
+<!-----------order-details-list------------>
+
+<div class="details">
+  <div class="recentorders">
+    <div class="cardheader">
+      <h2>Recent Orders</h2>
+      
+      <a href="#" class="btn">View All</a>
+      
+    </div>
+
+<table>
+  <thead>
+    <tr>
+      <td>Name</td>
+      <td>Price</td>
+      <td>Payment</td>
+      <td>Status</td>
+    </tr>
+  </thead>
+
+    <tbody>
+    <tr>
+      <td>Air Conditioner</td>
+      <td>$1,200</td>
+      <td>Paid</td>
+      <td><span class="statusDelivered">Delivered</span></td>
+    </tr>
+
+        <tr>
+      <td>Refrigerator</td>
+      <td>$870</td>
+      <td>Due</td>
+      <td><span class="statusPending">Pending</span></td>
+    </tr>
+
+        <tr>
+      <td>ASUS Laptop</td>
+      <td>$740</td>
+      <td>paid</td>
+      <td><span class="statusReturn">Return</span></td>
+    </tr>
+
+            <tr>
+      <td>Apple Watch</td>
+      <td>$900</td>
+      <td>Due</td>
+      <td><span class="statusInprocess">In Process</span></td>
+    </tr>
+
+
+        <tr>
+      <td>Air Conditioner</td>
+      <td>$1,200</td>
+      <td>Paid</td>
+      <td><span class="statusDelivered">Delivered</span></td>
+    </tr>
+
+        <tr>
+      <td>Refrigerator</td>
+      <td>$870</td>
+      <td>Due</td>
+      <td><span class="statusPending">Pending</span></td>
+    </tr>
+
+        <tr>
+      <td>ASUS Laptop</td>
+      <td>$740</td>
+      <td>paid</td>
+      <td><span class="statusReturn">Return</span></td>
+    </tr>
+
+            <tr>
+      <td>Apple Watch</td>
+      <td>$900</td>
+      <td>Due</td>
+      <td><span class="statusInprocess">In Process</span></td>
+    </tr>
+
+
+    </tbody>
+</table>
+
+  </div>
+
+
+  <!-------------------New  Customers--------------------------->
+
+<div class="recentCustomers">
+
+      <div class="cardheader">
+      <h2>Recent Customers</h2>
+    </div>
+
+    <table>
+      <tr>
+        <td width="60px">
+            <div class="imgbx"><img src="user3.jpeg" alt=""></div>
+        </td>
+        <td>
+          <h4>David <br><span>Italy</span></h4>
+        </td>
+      </tr>
+
+            <tr>
+        <td width="60px">
+            <div class="imgbx"><img src="user4.png" alt=""></div>
+        </td>
+        <td>
+          <h4>Mathew <br><span>India</span></h4>
+        </td>
+      </tr>
+
+            <tr>
+        <td width="60px">
+            <div class="imgbx"><img src="user3.jpeg" alt=""></div>
+        </td>
+        <td>
+          <h4>David<br><span>Italy</span></h4>
+        </td>
+      </tr>
+
+            <tr>
+        <td width="60px">
+            <div class="imgbx"><img src="user4.png" alt=""></div>
+        </td>
+        <td>
+          <h4>Mathew<br><span>India</span></h4>
+        </td>
+      </tr>
+
+            <tr>
+        <td width="60px">
+            <div class="imgbx"><img src="user3.jpeg" alt=""></div>
+        </td>
+        <td>
+          <h4>David <br><span>Italy</span></h4>
+        </td>
+      </tr>
+
+            <tr>
+        <td width="60px">
+            <div class="imgbx"><img src="user4.png" alt=""></div>
+        </td>
+        <td>
+          <h4>Mathew <br><span>India</span></h4>
+        </td>
+      </tr>
+
+            <tr>
+        <td width="60px">
+            <div class="imgbx"><img src="user3.jpeg" alt=""></div>
+        </td>
+        <td>
+          <h4>David <br><span>Italy</span></h4>
+        </td>
+      </tr>
+
+            <tr>
+        <td width="60px">
+            <div class="imgbx"><img src="user4.png" alt=""></div>
+        </td>
+        <td>
+          <h4>Mathew<br><span>India</span></h4>
+        </td>
+      </tr>
+    </table>
+</div>
+
+  </div>
+  </div>
+
+  </div>
+
+
+
+     <!--scripts-->
+   <script src="dashboard.js"></script>
+
+</body> 
+</html>
+
+
+
+
+
